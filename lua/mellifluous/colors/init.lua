@@ -7,6 +7,7 @@ function M.get_colorsets_table()
         mountain = 3,
         tender = 4,
         kanagawa_dragon = 5,
+        hydrangea = 6,
     }
 end
 
